@@ -1,0 +1,36 @@
+{
+  "name": "idea-to-app-film",
+  "version": "1.0.0",
+  "description": "An 8-second launch film drawn and scored entirely by TypeScript: a prompt that types itself, a phone in a Christmas case and a logo made of petals.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AatmanAJ/idea-to-app-film.git"
+  },
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "build": "npm run render && npm run sound && npm run mux",
+    "fonts": "uv run --with fonttools tools/build_fonts.py",
+    "still": "node src/cli/still.ts",
+    "render": "node src/cli/render.ts",
+    "sheet": "node src/cli/sheet.ts",
+    "preview": "node src/cli/preview.ts",
+    "sound": "node src/cli/sound.ts",
+    "mux": "node src/cli/mux.ts",
+    "dev": "vite --open /web/",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"src/**/*.test.ts\""
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.80",
+    "opentype.js": "^1.3.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.0",
+    "@types/opentype.js": "^1.3.8",
+    "typescript": "^5.9.0",
+    "vite": "^7.1.0"
+  }
+}

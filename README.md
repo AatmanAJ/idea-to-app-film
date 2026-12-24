@@ -7,6 +7,8 @@ one command. A question flies in, a prompt types itself, a button floods the scr
 turns round in the snow, and four petals close into a logo. No video footage, 3D package or After Effects project went
 into it. Every frame is a pure function of its number.
 
+https://github.com/user-attachments/assets/b5198825-b09d-4953-ac68-6bd2a300407a
+
 Fork it and make it yours. If you are a coding agent, start with [AGENTS.md](AGENTS.md).
 
 It is a study: a shot-for-shot recreation in code of a short film for Appy Pie's app builder, made to learn how that film
